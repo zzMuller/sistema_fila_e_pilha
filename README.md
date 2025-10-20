@@ -6,7 +6,7 @@ Trabalho acadêmico que implementa **Pilha** (histórico de solicitações) e **
 
 ## Integrantes
 
-- Bernardo Schlottag Muller
+- Bernardo Schlottag Müller
 - Enzo Wasko Amorim
 
 ---
